@@ -14,8 +14,6 @@ class ApplicationsTable
     {
         return $table
             ->columns([
-                TextColumn::make('name')
-                    ->searchable(),
                 TextColumn::make('phone')
                     ->searchable(),
                 TextColumn::make('comment')

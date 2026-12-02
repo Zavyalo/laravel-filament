@@ -13,11 +13,10 @@ return new class extends Migration
     {
         Schema::create('applications', function (Blueprint $table) {
             $table->id();
-            $table->string('name'); 
             $table->string('phone'); 
             $table->string('comment'); 
             $table->string('from'); 
-            $table->string('status'); 
+            $table->foreignId('status_id')->nullable()->constrained();
             $table->timestamps();
         });
     }

@@ -11,8 +11,6 @@ class ApplicationsForm
     {
         return $schema
             ->components([
-                TextInput::make('name')
-                    ->required(),
                 TextInput::make('phone')
                     ->tel()
                     ->required(),
