@@ -2,13 +2,13 @@
 
 namespace App\Filament\Resources\Applications\Pages;
 
-use App\Filament\Resources\Applications\ApplicationsResource;
+use App\Filament\Resources\Applications\ApplicationResource;
 use Filament\Actions\DeleteAction;
 use Filament\Resources\Pages\EditRecord;
 
-class EditApplications extends EditRecord
+class EditApplication extends EditRecord
 {
-    protected static string $resource = ApplicationsResource::class;
+    protected static string $resource = ApplicationResource::class;
 
     protected function getHeaderActions(): array
     {

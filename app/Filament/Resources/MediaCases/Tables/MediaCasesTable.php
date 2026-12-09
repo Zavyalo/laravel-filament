@@ -18,7 +18,7 @@ class MediaCasesTable
                     ->searchable(),
                 TextColumn::make('atalternative_text')
                     ->searchable(),
-                TextColumn::make('cases_id')
+                TextColumn::make('case_id')
                     ->numeric()
                     ->sortable(),
                 TextColumn::make('created_at')

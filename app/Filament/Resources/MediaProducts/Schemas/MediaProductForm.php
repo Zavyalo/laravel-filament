@@ -16,7 +16,7 @@ class MediaProductForm
                     ->required(),
                 TextInput::make('atalternative_text')
                     ->required(),
-                TextInput::make('products_id')
+                TextInput::make('product_id')
                     ->numeric()
                     ->default(null),
             ]);

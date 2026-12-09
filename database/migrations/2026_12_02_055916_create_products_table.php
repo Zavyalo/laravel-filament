@@ -18,7 +18,7 @@ return new class extends Migration
             $table->double('price'); 
             $table->string('description'); 
             $table->string('specifications');
-            $table->foreignId('categories_id')->nullable()->constrained();
+            $table->foreignId('category_id')->nullable()->constrained();
             $table->timestamps();
         });
     }

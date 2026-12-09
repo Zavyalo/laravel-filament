@@ -16,7 +16,7 @@ class MediaCasesForm
                     ->required(),
                 TextInput::make('atalternative_text')
                     ->required(),
-                TextInput::make('cases_id')
+                TextInput::make('case_id')
                     ->numeric()
                     ->default(null),
             ]);

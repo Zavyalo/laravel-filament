@@ -15,7 +15,7 @@ return new class extends Migration
             $table->id();
             $table->string('img_url'); 
             $table->string('atalternative_text'); 
-            $table->foreignId('products_id')->nullable()->constrained();
+            $table->foreignId('product_id')->nullable()->constrained();
             $table->timestamps();
         });
     }

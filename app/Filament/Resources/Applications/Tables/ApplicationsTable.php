@@ -20,7 +20,9 @@ class ApplicationsTable
                     ->searchable(),
                 TextColumn::make('from')
                     ->searchable(),
-                TextColumn::make('status')
+                TextColumn::make('status.name')
+                    ->label('Статус')
+                    ->sortable()
                     ->searchable(),
                 TextColumn::make('created_at')
                     ->dateTime()

@@ -3,6 +3,7 @@
 namespace App\Models;
 
 use Illuminate\Database\Eloquent\Model;
+use Illuminate\Database\Eloquent\Relations\BelongsTo;
 
 class Applications extends Model
 {
@@ -12,5 +13,12 @@ class Applications extends Model
            'from',
            'status_id',
        ];
+       
+    public function status(): BelongsTo
+    {
+        return $this->belongsTo(Status::class);
+    }
+
+
 
 }

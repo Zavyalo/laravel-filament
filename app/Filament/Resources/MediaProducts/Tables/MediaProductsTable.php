@@ -18,7 +18,7 @@ class MediaProductsTable
                     ->searchable(),
                 TextColumn::make('atalternative_text')
                     ->searchable(),
-                TextColumn::make('products_id')
+                TextColumn::make('product_id')
                     ->numeric()
                     ->sortable(),
                 TextColumn::make('created_at')

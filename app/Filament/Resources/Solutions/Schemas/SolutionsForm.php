@@ -18,7 +18,7 @@ class SolutionsForm
                 Textarea::make('description')
                     ->required()
                     ->columnSpanFull(),
-                Toggle::make('is active')
+                Toggle::make('is_active')
                     ->required(),
             ]);
     }

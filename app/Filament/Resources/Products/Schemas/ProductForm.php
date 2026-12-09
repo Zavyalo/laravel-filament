@@ -4,6 +4,7 @@ namespace App\Filament\Resources\Products\Schemas;
 
 use Filament\Forms\Components\TextInput;
 use Filament\Schemas\Schema;
+use Filament\Tables\Columns\TextColumn;
 
 class ProductForm
 {
@@ -23,9 +24,11 @@ class ProductForm
                     ->required(),
                 TextInput::make('specifications')
                     ->required(),
-                TextInput::make('categories_id')
+                TextInput::make('category_id')
                     ->numeric()
                     ->default(null),
+
+
             ]);
     }
 }

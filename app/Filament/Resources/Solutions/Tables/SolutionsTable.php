@@ -17,7 +17,7 @@ class SolutionsTable
             ->columns([
                 TextColumn::make('name')
                     ->searchable(),
-                IconColumn::make('is active')
+                IconColumn::make('is_active')
                     ->boolean(),
                 TextColumn::make('created_at')
                     ->dateTime()
